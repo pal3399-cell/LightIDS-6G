@@ -1,0 +1,1 @@
+{"scaling": "quantile", "smote": 0, "dprime": 20, "eps": null, "tau": 0.0001, "bits": 8, "alpha": 0.7, "T": 3}

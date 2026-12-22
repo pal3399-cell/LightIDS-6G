@@ -1,0 +1,3 @@
+{"depth": 4, "eta": 0.3, "rounds": 100, "beta": 0.0, "gamma": 0.0, "abl_beta": 0.25,
+ "A": {"depth": 4, "eta": 0.3, "rounds": 300, "beta": 0.0},
+ "rule": "S: smallest validation configuration within 0.05 pp of the best validation accuracy; A: best validation accuracy (seed-0 fit/validation split, 24-configuration grid)"}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "LightIDS-6G: Compact-by-Construction Boosted Trees for Lightweight Intrusion Detection at the 6G-Aligned IoT Edge"
+type: software
+license: MIT
+version: 1.0.0
+authors:
+  - name: "Priyanshu"
+    affiliation: "Manipal University Jaipur"
+  - family-names: "Saurabh"
+    given-names: "Praneet"
+    affiliation: "Manipal University Jaipur"
+  - family-names: "Pallavi"
+    given-names: "Pallavi"
+    affiliation: "Manipal University Jaipur"
+    email: "pallavi@jaipur.manipal.edu"
+repository-code: "https://github.com/<username>/LightIDS-6G"
