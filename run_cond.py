@@ -15,7 +15,7 @@ from datasets import LOADERS
 cond, SEED, odir = sys.argv[1], int(sys.argv[2]), sys.argv[3]
 os.makedirs(odir, exist_ok=True)
 OUT = f"{odir}/nslkdd_{cond}_s{SEED}.json"
-S = json.load(open("configs/settings_v2_nslkdd.json"))
+S = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "settings_v2_nslkdd.json")))
 X, y, NAMES, cat = LOADERS["nslkdd"]("data/nslkdd"); C = len(NAMES)
 if cond == "official":
     n_tr = 125973

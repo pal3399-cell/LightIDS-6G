@@ -1,6 +1,9 @@
 """Dataset loaders. Each returns (X DataFrame, y int array, class names, categorical column names)."""
 import pandas as pd, numpy as np, glob, os
 
+for _d in ("runs/v2/models", "runs/final/models", "runs/cond", "runs/loco"):  # output folders used by the experiment scripts
+    os.makedirs(_d, exist_ok=True)
+
 NSL_CAT = {"normal": 0}
 for a in "back land neptune pod smurf teardrop apache2 mailbomb processtable udpstorm".split(): NSL_CAT[a] = 1
 for a in "ipsweep nmap portsweep satan mscan saint".split(): NSL_CAT[a] = 2

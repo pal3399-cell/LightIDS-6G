@@ -9,7 +9,7 @@ from sklearn.metrics import accuracy_score, f1_score, precision_recall_fscore_su
 import lightids as L, boost as B, refine as RF
 from datasets import LOADERS
 cond, SEED = sys.argv[1], int(sys.argv[2])
-S = json.load(open("configs/settings_v2_nslkdd.json"))
+S = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "settings_v2_nslkdd.json")))
 X, y, N, cat = LOADERS["nslkdd"]("data/nslkdd"); C = 5
 if cond == "official":
     n = 125973; Xtr, Xte, ytr, yte = X.iloc[:n], X.iloc[n:], y[:n], y[n:]

@@ -1,0 +1,91 @@
+dataset,seed,method,accuracy_percent,macro_f1,size_kb
+nslkdd,0,v2,99.5623,0.9512,39.3
+nslkdd,0,v2-A,99.6364,0.9614,173.6
+nslkdd,0,v2 -grid,99.5657,0.9459,56.6
+nslkdd,0,v2 -cw,99.5724,0.9608,38.3
+nslkdd,0,v2 -int8leaf,99.5623,0.9512,58.4
+nslkdd,0,v2 +FS,99.4816,0.9436,40.9
+nslkdd,0,XGBoost,99.5994,0.9615,854.4
+nslkdd,0,LightGBM,99.6162,0.9576,724.6
+nslkdd,0,RF,99.5825,0.9502,1493.4
+nslkdd,0,ExtraTrees,99.5085,0.9469,3537.6
+nslkdd,0,DT,99.4243,0.9500,6.2
+nslkdd,0,RF-small,97.3101,0.6895,17.1
+nslkdd,0,DT-small,99.2392,0.9382,3.4
+nslkdd,0,XGB-float-small,99.6095,0.9608,73.3
+nslkdd,0,MLP,99.1617,0.9218,173.0
+nslkdd,1,v2,99.5825,0.9663,38.0
+nslkdd,1,v2-A,99.6398,0.9714,170.8
+nslkdd,1,v2 -grid,99.5758,0.9659,55.0
+nslkdd,1,v2 -cw,99.6027,0.9689,37.2
+nslkdd,1,v2 -int8leaf,99.5825,0.9663,56.6
+nslkdd,1,v2 +FS,99.4984,0.9552,40.7
+nslkdd,1,XGBoost,99.6027,0.9726,852.5
+nslkdd,1,LightGBM,99.5893,0.9664,724.6
+nslkdd,1,RF,99.4917,0.9551,1486.9
+nslkdd,1,ExtraTrees,99.4243,0.9552,3461.8
+nslkdd,1,DT,99.3536,0.9415,6.2
+nslkdd,1,RF-small,97.9599,0.8025,18.2
+nslkdd,1,DT-small,99.1449,0.9314,3.4
+nslkdd,1,XGB-float-small,99.6027,0.9640,72.1
+nslkdd,1,MLP,99.1685,0.9320,173.0
+nslkdd,2,v2,99.6263,0.9740,39.2
+nslkdd,2,v2-A,99.7071,0.9837,169.7
+nslkdd,2,v2 -grid,99.6330,0.9717,57.1
+nslkdd,2,v2 -cw,99.6465,0.9728,38.0
+nslkdd,2,v2 -int8leaf,99.6263,0.9740,58.2
+nslkdd,2,v2 +FS,99.5893,0.9630,41.0
+nslkdd,2,XGBoost,99.6532,0.9789,866.9
+nslkdd,2,LightGBM,99.6532,0.9771,724.6
+nslkdd,2,RF,99.6229,0.9732,1487.1
+nslkdd,2,ExtraTrees,99.5657,0.9635,3577.1
+nslkdd,2,DT,99.4041,0.9295,6.2
+nslkdd,2,RF-small,97.7814,0.7309,18.5
+nslkdd,2,DT-small,99.3368,0.9262,3.3
+nslkdd,2,XGB-float-small,99.6330,0.9700,73.2
+nslkdd,2,MLP,99.2190,0.9477,173.0
+nslkdd,3,v2,99.6431,0.9781,39.0
+nslkdd,3,v2-A,99.7004,0.9695,169.5
+nslkdd,3,v2 -grid,99.6263,0.9735,56.4
+nslkdd,3,v2 -cw,99.6196,0.9645,38.1
+nslkdd,3,v2 -int8leaf,99.6431,0.9781,58.0
+nslkdd,3,v2 +FS,99.5421,0.9594,41.5
+nslkdd,3,XGBoost,99.6600,0.9737,850.7
+nslkdd,3,LightGBM,99.6600,0.9736,724.6
+nslkdd,3,RF,99.5994,0.9578,1484.0
+nslkdd,3,ExtraTrees,99.5590,0.9670,3512.1
+nslkdd,3,DT,99.3974,0.9468,6.2
+nslkdd,3,RF-small,98.0104,0.7416,18.3
+nslkdd,3,DT-small,99.2526,0.9451,3.3
+nslkdd,3,XGB-float-small,99.6532,0.9664,73.5
+nslkdd,3,MLP,99.2526,0.9395,173.0
+nslkdd,4,v2,99.6027,0.9618,38.7
+nslkdd,4,v2-A,99.6398,0.9675,169.5
+nslkdd,4,v2 -grid,99.5792,0.9548,56.2
+nslkdd,4,v2 -cw,99.5893,0.9564,38.0
+nslkdd,4,v2 -int8leaf,99.6061,0.9619,57.5
+nslkdd,4,v2 +FS,99.5253,0.9544,40.7
+nslkdd,4,XGBoost,99.5893,0.9634,850.1
+nslkdd,4,LightGBM,99.5724,0.9604,724.6
+nslkdd,4,RF,99.5421,0.9600,1469.6
+nslkdd,4,ExtraTrees,99.4445,0.9602,3535.5
+nslkdd,4,DT,99.4412,0.9518,6.2
+nslkdd,4,RF-small,98.2831,0.7603,19.0
+nslkdd,4,DT-small,99.2998,0.9470,3.3
+nslkdd,4,XGB-float-small,99.5825,0.9605,73.2
+nslkdd,4,MLP,99.2695,0.9393,173.0
+iot23,0,v2,99.7471,0.9579,38.8
+iot23,0,v2-A,99.7708,0.9733,117.2
+iot23,0,v2 -grid,99.7067,0.9579,58.7
+iot23,0,v2 -cw,99.7373,0.9075,40.8
+iot23,0,v2 -int8leaf,99.7485,0.9579,57.5
+iot23,0,v2 +FS,99.7429,0.9453,39.9
+iot23,0,XGBoost,99.7262,0.9728,1302.5
+iot23,0,LightGBM,99.7798,0.9742,907.7
+iot23,0,RF,99.7464,0.9236,4191.3
+iot23,0,ExtraTrees,99.7157,0.9228,19832.0
+iot23,0,DT,99.7492,0.8996,19.3
+iot23,0,RF-small,91.5156,0.7266,15.1
+iot23,0,DT-small,99.3228,0.8405,3.8
+iot23,0,XGB-float-small,99.7060,0.9578,78.5
+iot23,0,MLP,98.5091,0.8357,187.0

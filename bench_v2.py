@@ -1,6 +1,7 @@
 """Single-flow inference benchmark for a serialized LightIDS-6G v2 model (compact boosted format of boost.py).
 Pure Python + NumPy. Usage: python3 bench_v2.py <model.bin> <features.npy> [n=2000] [warmup=200]
 features.npy: uint8 grid levels (grid models) or float32 scaled features (float models)."""
+import os
 import sys, time, struct
 import numpy as np
 
@@ -74,7 +75,7 @@ def main():
     for x in X[warm:warm + n]:
         t = time.perf_counter(); preds.append(predict_one(model, x)); lat.append((time.perf_counter() - t) * 1e3)
     lat = np.array(lat)
-    np.save("runs/bench_v2_preds.npy", np.array(preds))
+    os.makedirs("runs", exist_ok=True); np.save("runs/bench_v2_preds.npy", np.array(preds))
     print(f"latency_ms_mean={lat.mean():.4f} latency_ms_sd={lat.std(ddof=1):.4f} n={len(lat)} peak_rss_mb={vm('VmHWM'):.1f} base_rss_mb={base_rss:.1f}")
 
 
